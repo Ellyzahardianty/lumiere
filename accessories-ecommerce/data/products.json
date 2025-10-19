@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Golden Elegance Bracelet",
+      "category": "Bracelets",
+      "price": 45.99,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Elegant gold-plated bracelet with delicate chain design"
+    },
+    {
+      "id": 2,
+      "name": "Pearl Drop Earrings",
+      "category": "Earrings",
+      "price": 38.5,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Sophisticated pearl earrings with rose gold accents"
+    },
+    {
+      "id": 3,
+      "name": "Minimalist Necklace",
+      "category": "Necklaces",
+      "price": 52.0,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Sleek and modern necklace with geometric pendant"
+    },
+    {
+      "id": 4,
+      "name": "Velvet Hair Band",
+      "category": "Hair Accessories",
+      "price": 22.99,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Luxurious velvet hair band in blush pink"
+    },
+    {
+      "id": 5,
+      "name": "Crystal Hair Clip",
+      "category": "Hair Accessories",
+      "price": 28.75,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Sparkling crystal-embellished hair clip"
+    },
+    {
+      "id": 6,
+      "name": "Layered Gold Necklace",
+      "category": "Necklaces",
+      "price": 65.0,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Multi-layered gold necklace with delicate chains"
+    }
+  ]
+}
